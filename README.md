@@ -35,7 +35,8 @@ A **production-ready** Terraform/OpenTofu module for managing Scaleway domain re
 
 ```hcl
 module "dns" {
-  source = "path/to/scaleway-domains"
+  source  = "tf-scaleway-modules/domains/scaleway"
+  version = "~> 3.0"
 
   domain = "example.com"
 
@@ -62,7 +63,8 @@ module "dns" {
 
 ```hcl
 module "dns" {
-  source = "path/to/scaleway-domains"
+  source  = "tf-scaleway-modules/domains/scaleway"
+  version = "~> 3.0"
 
   # Omit project_id to use the default project of the provider configuration
   project_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
@@ -90,7 +92,8 @@ Register a new domain with Scaleway:
 
 ```hcl
 module "my_domain" {
-  source = "path/to/scaleway-domains"
+  source  = "tf-scaleway-modules/domains/scaleway"
+  version = "~> 3.0"
 
   domain = "my-new-domain.com"
 
@@ -431,7 +434,7 @@ Changes are planned with [OpenSpec](https://github.com/Fission-AI/OpenSpec): `op
    mise run spec-validate
    ```
 6. Pre-commit hooks will automatically run on commit
-7. Submit a merge request
+7. Open a pull request against `main`; its title must follow Conventional Commits (it becomes the squash-merge commit message)
 
 ## License
 
