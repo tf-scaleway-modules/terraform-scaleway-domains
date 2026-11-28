@@ -27,9 +27,7 @@ context: |
   Project: OpenTofu/Terraform module for Scaleway Domains: optional domain
   registration, an optional DNS zone for a domain or subdomain, and DNS records
   (standard plus Scaleway dynamic DNS: geo IP, weighted, view, HTTP service).
-  Each feature can be used independently. Published at
-  gitlab.com/leminnov/terraform/modules/scaleway-domains; consumers pin a git
-  tag (?ref=vX.Y.Z); Apache-2.0.
+  Each feature can be used independently. Published on GitHub (github.com/tf-scaleway-modules/terraform-scaleway-domains, GitLab is a read-only backup mirror); consumers use the Registry module tf-scaleway-modules/domains/scaleway (~> 3.0); Apache-2.0.
 
   Stack: HCL only. required_version >= 1.11.0. Providers pinned with ~> in
   versions.tf: scaleway/scaleway ~> 2.89. Every tool is pinned in mise.toml.
