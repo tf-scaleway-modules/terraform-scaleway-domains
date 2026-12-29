@@ -355,14 +355,14 @@ moved {
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.11.0 |
 | <a name="requirement_scaleway"></a> [scaleway](#requirement\_scaleway) | ~> 2.89 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_scaleway"></a> [scaleway](#provider\_scaleway) | ~> 2.89 |
 
 ## Modules
@@ -372,7 +372,7 @@ No modules.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [scaleway_domain_record.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/domain_record) | resource |
 | [scaleway_domain_registration.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/domain_registration) | resource |
 | [scaleway_domain_zone.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/domain_zone) | resource |
@@ -380,7 +380,7 @@ No modules.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_create_zone"></a> [create\_zone](#input\_create\_zone) | Whether to create the DNS zone for `domain` and `subdomain`. Set to `false` (default) if the zone already exists and you only manage records. | `bool` | `false` | no |
 | <a name="input_domain"></a> [domain](#input\_domain) | Root domain name for DNS management, for example `example.com`. It is registered by this module when `registration` is set, otherwise it must already be registered or transferred to Scaleway. | `string` | n/a | yes |
 | <a name="input_project_id"></a> [project\_id](#input\_project\_id) | Scaleway Project ID (UUID) applied to the domain registration and the DNS zone. `null` uses the default project of the provider configuration. | `string` | `null` | no |
@@ -391,7 +391,7 @@ No modules.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_dns_zone"></a> [dns\_zone](#output\_dns\_zone) | The full DNS zone name (domain or subdomain.domain). |
 | <a name="output_records"></a> [records](#output\_records) | Map of DNS records created by this module, keyed like the records input. |
 | <a name="output_registration_ds_record"></a> [registration\_ds\_record](#output\_registration\_ds\_record) | The DNSSEC DS record to publish at the registrar; empty until dnssec is enabled (null if registration = null). |
